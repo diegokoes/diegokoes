@@ -380,10 +380,10 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                1536 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.55 % 
-🌆 Daytime                3847 commits        ███████░░░░░░░░░░░░░░░░░░   28.92 % 
-🌃 Evening                5956 commits        ███████████░░░░░░░░░░░░░░   44.78 % 
-🌙 Night                  1961 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.74 % 
+🌞 Morning                364 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.40 % 
+🌆 Daytime                1114 commits        ███████░░░░░░░░░░░░░░░░░░   28.76 % 
+🌃 Evening                1834 commits        ████████████░░░░░░░░░░░░░   47.34 % 
+🌙 Night                  562 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.51 % 
 ```
 
 
@@ -393,24 +393,24 @@
 🕑︎ Time Zone: Europe/Madrid
 
 💬 Programming Languages: 
-Markdown                 5 hrs 49 mins       ██████████████░░░░░░░░░░░   57.43 % 
-JavaScript               1 hr 35 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.67 % 
-Lua                      48 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.98 % 
-Other                    36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.04 % 
-TypeScript               29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.82 % 
+Markdown                 1 hr 31 mins        ████████████░░░░░░░░░░░░░   49.06 % 
+Svelte                   35 mins             █████░░░░░░░░░░░░░░░░░░░░   18.86 % 
+Other                    20 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.06 % 
+JavaScript               20 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.88 % 
+TypeScript               18 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.12 % 
 
 🐱‍💻 Projects: 
-tachy                    4 hrs 31 mins       ███████████░░░░░░░░░░░░░░   44.64 % 
-dotfiles                 2 hrs 28 mins       ██████░░░░░░░░░░░░░░░░░░░   24.43 % 
-obsidian_programming     2 hrs 7 mins        █████░░░░░░░░░░░░░░░░░░░░   21.02 % 
-diegokoes                42 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.06 % 
-koes                     10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.77 % 
+tachy                    2 hrs 40 mins       █████████████████████░░░░   85.73 % 
+xlcore                   16 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.79 % 
+hub                      4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.62 % 
+ffxivConfig              3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.66 % 
+scratchpad               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.60 % 
 
 💻 Operating System: 
-Linux                    10 hrs 8 mins       █████████████████████████   100.00 % 
+Linux                    3 hrs 7 mins        █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 01/11/2026 12:18:46 UTC
+ Last Updated on 27/12/2026 18:08:18 UTC
 <!--END_SECTION:waka-->
 </details>
