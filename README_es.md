@@ -391,24 +391,22 @@
 🕑︎ Time Zone: Europa/Madrid
 
 💬 Lenguajes: 
-Markdown                 1 hr 31 mins        ████████████░░░░░░░░░░░░░   49.06 % 
-Svelte                   35 mins             █████░░░░░░░░░░░░░░░░░░░░   18.86 % 
-Other                    20 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.06 % 
-JavaScript               20 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.88 % 
-TypeScript               18 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.12 % 
+TypeScript               1 hr 1 min          ██████████░░░░░░░░░░░░░░░   39.28 % 
+Other                    47 mins             ████████░░░░░░░░░░░░░░░░░   30.21 % 
+Markdown                 40 mins             ██████░░░░░░░░░░░░░░░░░░░   25.61 % 
+Svelte                   3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.15 % 
+Text                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.52 % 
 
 🐱‍💻 Proyectos: 
-tachy                    2 hrs 40 mins       █████████████████████░░░░   85.73 % 
-xlcore                   16 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.79 % 
-hub                      4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.62 % 
-ffxivConfig              3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.66 % 
-scratchpad               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.60 % 
+tachy                    1 hr 52 mins        ██████████████████░░░░░░░   71.69 % 
+koes                     36 mins             ██████░░░░░░░░░░░░░░░░░░░   23.30 % 
+diegokoes                7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.01 % 
 
 💻 Sistemas Operativos: 
-Linux                    3 hrs 7 mins        █████████████████████████   100.00 % 
+Linux                    2 hrs 37 mins       █████████████████████████   100.00 % 
 ```
 
 
- Última actualización el 27/12/2026 21:41:20 UTC
+ Última actualización el 28/12/2026 03:51:05 UTC
 <!--END_SECTION:waka_es-->
 </details>
