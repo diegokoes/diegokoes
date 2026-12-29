@@ -393,22 +393,24 @@
 🕑︎ Time Zone: Europe/Madrid
 
 💬 Programming Languages: 
-TypeScript               1 hr 1 min          ██████████░░░░░░░░░░░░░░░   39.28 % 
-Other                    47 mins             ████████░░░░░░░░░░░░░░░░░   30.21 % 
-Markdown                 40 mins             ██████░░░░░░░░░░░░░░░░░░░   25.61 % 
-Svelte                   3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.15 % 
-Text                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.52 % 
+Markdown                 8 hrs 32 mins       ██████████████░░░░░░░░░░░   54.48 % 
+TypeScript               2 hrs 8 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.68 % 
+Other                    1 hr 28 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.44 % 
+JSON                     1 hr 3 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.79 % 
+Svelte                   57 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.14 % 
 
 🐱‍💻 Projects: 
-tachy                    1 hr 52 mins        ██████████████████░░░░░░░   71.69 % 
-koes                     36 mins             ██████░░░░░░░░░░░░░░░░░░░   23.30 % 
-diegokoes                7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.01 % 
+tachy                    14 hrs              ██████████████████████░░░   89.33 % 
+koes                     54 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.77 % 
+scratchpad               18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   02.00 % 
+tachy-round1             9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.06 % 
+diegokoes                7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.84 % 
 
 💻 Operating System: 
-Linux                    2 hrs 37 mins       █████████████████████████   100.00 % 
+Linux                    15 hrs 41 mins      █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 29/12/2026 01:22:34 UTC
+ Last Updated on 29/12/2026 14:12:25 UTC
 <!--END_SECTION:waka-->
 </details>
