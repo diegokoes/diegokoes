@@ -393,24 +393,24 @@
 🕑︎ Time Zone: Europe/Madrid
 
 💬 Programming Languages: 
-Markdown                 5 hrs 46 mins       ████████████░░░░░░░░░░░░░   49.81 % 
-TypeScript               1 hr 52 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.20 % 
-Other                    1 hr 32 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.26 % 
-JSON                     1 hr 3 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.19 % 
-Docker                   36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.20 % 
+Markdown                 2 hrs 51 mins       ██████████░░░░░░░░░░░░░░░   39.46 % 
+TypeScript               1 hr 52 mins        ███████░░░░░░░░░░░░░░░░░░   26.01 % 
+Other                    1 hr 32 mins        █████░░░░░░░░░░░░░░░░░░░░   21.28 % 
+Docker                   26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.17 % 
+Text                     8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.95 % 
 
 🐱‍💻 Projects: 
-tachy                    9 hrs 59 mins       ██████████████████████░░░   86.11 % 
-koes                     44 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.36 % 
-tachy-round1             36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.31 % 
-diegokoes                7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.13 % 
-sso                      5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.77 % 
+tachy                    5 hrs 37 mins       ███████████████████░░░░░░   77.96 % 
+koes                     44 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.22 % 
+tachy-round1             36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.53 % 
+diegokoes                7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.82 % 
+sso                      5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.24 % 
 
 💻 Operating System: 
-Linux                    11 hrs 35 mins      █████████████████████████   100.00 % 
+Linux                    7 hrs 13 mins       █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 31/12/2026 22:57:13 UTC
+ Last Updated on 01/01/2027 04:34:46 UTC
 <!--END_SECTION:waka-->
 </details>
