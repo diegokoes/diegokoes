@@ -391,24 +391,24 @@
 🕑︎ Time Zone: Europa/Madrid
 
 💬 Lenguajes: 
-Markdown                 2 hrs 51 mins       ██████████░░░░░░░░░░░░░░░   39.46 % 
-TypeScript               1 hr 52 mins        ███████░░░░░░░░░░░░░░░░░░   26.01 % 
-Other                    1 hr 32 mins        █████░░░░░░░░░░░░░░░░░░░░   21.28 % 
-Docker                   26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.17 % 
-Text                     8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.95 % 
+Markdown                 2 hrs 56 mins       █████████░░░░░░░░░░░░░░░░   35.86 % 
+TypeScript               2 hrs 2 mins        ██████░░░░░░░░░░░░░░░░░░░   24.89 % 
+Other                    1 hr 45 mins        █████░░░░░░░░░░░░░░░░░░░░   21.47 % 
+Diff                     40 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.15 % 
+Text                     25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.18 % 
 
 🐱‍💻 Proyectos: 
-tachy                    5 hrs 37 mins       ███████████████████░░░░░░   77.96 % 
-koes                     44 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.22 % 
-tachy-round1             36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.53 % 
-diegokoes                7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.82 % 
-sso                      5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.24 % 
+tachy                    6 hrs 26 mins       ████████████████████░░░░░   78.30 % 
+koes                     39 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.11 % 
+tachy-round1             36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.50 % 
+run                      11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.36 % 
+diegokoes                7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.60 % 
 
 💻 Sistemas Operativos: 
-Linux                    7 hrs 13 mins       █████████████████████████   100.00 % 
+Linux                    8 hrs 13 mins       █████████████████████████   100.00 % 
 ```
 
 
- Última actualización el 01/01/2027 23:00:15 UTC
+ Última actualización el 02/01/2027 04:00:06 UTC
 <!--END_SECTION:waka_es-->
 </details>
